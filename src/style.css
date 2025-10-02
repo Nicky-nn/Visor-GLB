@@ -1,0 +1,203 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  overflow: hidden;
+}
+
+#app {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+#canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+}
+
+#controls {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  max-width: 300px;
+  z-index: 100;
+}
+
+#controls h1 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  color: #64b5f6;
+}
+
+#controls p {
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  opacity: 0.8;
+}
+
+.instructions {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.instructions p {
+  margin: 4px 0;
+  font-size: 0.8rem;
+}
+
+.instructions strong {
+  color: #81c784;
+}
+
+#info {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#info p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+#material-controls {
+  margin-top: 15px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#material-controls h3 {
+  margin: 0 0 10px 0;
+  font-size: 1rem;
+  color: #81c784;
+}
+
+#material-controls label {
+  display: block;
+  margin: 8px 0;
+  font-size: 0.8rem;
+  color: #e0e0e0;
+}
+
+#material-controls input[type="range"] {
+  width: 100%;
+  margin: 4px 0;
+}
+
+#material-controls button {
+  width: 100%;
+  padding: 8px;
+  margin: 10px 0 0 0;
+  background: rgba(100, 181, 246, 0.2);
+  border: 1px solid #64b5f6;
+  color: #64b5f6;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+#material-controls button:hover {
+  background: rgba(100, 181, 246, 0.3);
+}
+
+#object-list {
+  margin-bottom: 15px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.7);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#object-list h3 {
+  margin: 0 0 10px 0;
+  font-size: 1rem;
+  color: #ffb74d;
+}
+
+#objects-container {
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.object-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 8px 12px;
+  margin: 5px 0;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.8rem;
+}
+
+.object-item:hover {
+  background: rgba(255, 183, 77, 0.2);
+  border-color: #ffb74d;
+  transform: translateX(2px);
+}
+
+.object-item.selected {
+  background: rgba(255, 183, 77, 0.3);
+  border-color: #ffb74d;
+}
+
+.object-item .object-name {
+  font-weight: bold;
+  color: #ffb74d;
+}
+
+.object-item .object-info {
+  font-size: 0.7rem;
+  opacity: 0.7;
+  margin-top: 2px;
+}
+
+.loading {
+  color: #81c784;
+}
+
+.loaded {
+  color: #64b5f6;
+}
+
+.error {
+  color: #e57373;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #controls {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    top: auto;
+    max-width: none;
+  }
+  
+  #controls h1 {
+    font-size: 1.2rem;
+  }
+}

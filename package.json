@@ -1,0 +1,32 @@
+{
+  "name": "visor-glb-efecto-vidrio",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Visor interactivo de modelos 3D GLB optimizado para evaluar efectos de vidrio creados en Blender",
+  "keywords": ["three.js", "glb", "3d", "viewer", "glass", "blender", "vite", "typescript"],
+  "author": "Nicky-nn",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nicky-nn/Visor-GLB.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nicky-nn/Visor-GLB/issues"
+  },
+  "homepage": "https://github.com/Nicky-nn/Visor-GLB#readme",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7"
+  },
+  "dependencies": {
+    "@types/three": "^0.180.0",
+    "three": "^0.180.0",
+    "three-stdlib": "^2.36.0"
+  }
+}

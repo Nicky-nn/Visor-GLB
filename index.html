@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Visor GLB - Logon</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="canvas"></canvas>
+      <div id="controls">
+        <h1>Visor GLB - Efecto Vidrio</h1>
+        <div class="instructions">
+          <p><strong>Controles:</strong></p>
+          <p>🖱️ <strong>Clic izquierdo + arrastrar:</strong> Rotar</p>
+          <p>🖱️ <strong>Rueda del mouse:</strong> Zoom</p>
+          <p>🖱️ <strong>Clic derecho + arrastrar:</strong> Mover cámara</p>
+        </div>
+        <div id="info">
+          <p>Cargando modelo GLB...</p>
+        </div>
+        <div id="object-list" style="display: none;">
+          <h3>Objetos del Modelo</h3>
+          <div id="objects-container">
+            <!-- Los objetos se cargarán aquí -->
+          </div>
+        </div>
+        <div id="material-controls" style="display: none;">
+          <h3>Controles de Material</h3>
+          <label>Intensidad Ambiente: <input type="range" id="envIntensity" min="0" max="3" step="0.1" value="1.2"></label>
+          <label>Rugosidad: <input type="range" id="roughness" min="0" max="1" step="0.01" value="0.1"></label>
+          <label>Metalness: <input type="range" id="metalness" min="0" max="1" step="0.01" value="0.1"></label>
+          <label>Opacidad: <input type="range" id="opacity" min="0" max="1" step="0.01" value="1"></label>
+          <button id="toggleWireframe">Toggle Wireframe</button>
+          <button id="toggleAutoRotate">Auto Rotación</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>l>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>activeteory</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
